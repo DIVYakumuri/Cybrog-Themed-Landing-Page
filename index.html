@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>kineticform.io — Human-Centric Biomechanics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Minimalist Top Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark"></span>
+       kineticform.io
+      </a>
+
+      <!-- <div class="live-status"> -->
+        <!-- <span class="status-dot"></span>
+        <span>ATELIER 04 — BIO-SYNC NOMINAL</span>
+      </div> -->
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#prosthetics">Systems</a>
+        <a href="#atelier" class="nav-cta">Book Fitting</a>
+      </nav>
+
+      <button class="burger" id="burger" type="button" aria-label="Toggle Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Split Hero -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="mono-tag">SERIES 09 // BIOMECHANICAL ATELIER</p>
+        <h1>
+          Built for <br>
+          <em>feeling,</em> not <br>
+          just function.
+        </h1>
+        <p class="lead">
+          We craft lightweight titanium-carbon prosthetics and neural interfaces that translate intent into natural movement—with real tactile feedback.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#atelier" class="btn-solid">Schedule Calibration</a>
+          <a href="#prosthetics" class="btn-text">Inspect Hardware Index &darr;</a>
+        </div>
+      </div>
+
+      <!-- Interactive Cursor-Reactive Neural Fiber Canvas -->
+      <div class="hero-stage" id="hero-stage">
+        <canvas id="neural-canvas"></canvas>
+        <div class="stage-caption">
+          <span>FIG 1.0 — SYNAPTIC WAVEFORM RESPONSE</span>
+          <span id="cursor-readout">MOVE CURSOR TO STIMULATE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Manifesto Strip (Balanced Left & Right Columns) -->
+    <section id="philosophy" class="manifesto">
+      <div class="container manifesto-grid">
+        <div class="manifesto-aside">
+          <span class="mono-tag">01 // HUMAN FIRST</span>
+
+          <div class="atelier-spec-card">
+            <div class="spec-card-top">
+              <span>ISO-13485 CERTIFIED</span>
+              <span class="orange-dot"></span>
+            </div>
+            <div class="spec-ring-graphic" aria-hidden="true">
+              <div class="ring-a"></div>
+              <div class="ring-b"></div>
+              <span>BIO<br>SYNC</span>
+            </div>
+            <ul class="aside-meta">
+              <li><span>CHASSIS</span><span>Ti-6Al-4V + Carbon</span></li>
+              <li><span>INTERFACE</span><span>Non-Invasive Myo</span></li>
+              <li><span>CALIBRATION</span><span>1:1 Anatomical</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="manifesto-body">
+          <h2>Technology should disappear the moment you touch someone’s hand.</h2>
+          <p>
+            Cold metal and rigid servos belong in factories, not on human bodies. Every KINETIC//FORM prosthetic is sculpted to your anatomy, wrapped in warm bio-silicone, and calibrated to your unique nervous system.
+          </p>
+          <div class="stat-strip">
+            <div class="stat-item">
+              <span class="stat-num">340g</span>
+              <span class="stat-desc">Total skeletal chassis weight</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">0.3ms</span>
+              <span class="stat-desc">Myoelectric nerve response</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">18 hrs</span>
+              <span class="stat-desc">Silent kinetic battery cycle</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Non-Boxy Architectural Spec Index -->
+    <section id="prosthetics" class="systems container">
+      <div class="section-top">
+        <span class="mono-tag">02 // HARDWARE INDEX</span>
+        <h2>Modular Augmentations</h2>
+      </div>
+
+      <div class="spec-index" id="spec-index">
+        <!-- Row 1 -->
+        <div class="spec-row active">
+          <button class="spec-trigger" type="button" aria-expanded="true">
+            <span class="spec-num">01</span>
+            <span class="spec-name">Tactile Myo-Hand Mk.IV</span>
+            <span class="spec-category">UPPER LIMB // SENSORY</span>
+            <span class="spec-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="spec-drawer">
+            <div class="drawer-inner">
+              <p>
+                Micro-pressure sensors across all five fingertips send gentle, proportional pulses back to residual nerves—letting you gauge the fragility of a glass or the warmth of a cup.
+              </p>
+              <div class="telemetry-bars">
+                <div class="t-row">
+                  <span>Grip Sensitivity</span>
+                  <div class="t-track"><div class="t-fill" style="width: 94%;"></div></div>
+                  <span>94%</span>
+                </div>
+                <div class="t-row">
+                  <span>Acoustic Silence</span>
+                  <div class="t-track"><div class="t-fill" style="width: 98%;"></div></div>
+                  <span>98%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="spec-row">
+          <button class="spec-trigger" type="button" aria-expanded="false">
+            <span class="spec-num">02</span>
+            <span class="spec-name">Ocular Iris microLens</span>
+            <span class="spec-category">OPTICAL // ADAPTIVE</span>
+            <span class="spec-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="spec-drawer">
+            <div class="drawer-inner">
+              <p>
+                A biometric contact-grade optical layer that adjusts focal depth instantaneously and filters harsh glare while preserving natural color warmth and eye contact.
+              </p>
+              <div class="telemetry-bars">
+                <div class="t-row">
+                  <span>Low-Light Clarity</span>
+                  <div class="t-track"><div class="t-fill" style="width: 91%;"></div></div>
+                  <span>91%</span>
+                </div>
+                <div class="t-row">
+                  <span>Visual Naturalism</span>
+                  <div class="t-track"><div class="t-fill" style="width: 99%;"></div></div>
+                  <span>99%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="spec-row">
+          <button class="spec-trigger" type="button" aria-expanded="false">
+            <span class="spec-num">03</span>
+            <span class="spec-name">Lumbar Exoskeletal Brace</span>
+            <span class="spec-category">SPINAL // KINETIC ASSIST</span>
+            <span class="spec-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="spec-drawer">
+            <div class="drawer-inner">
+              <p>
+                Worn invisibly beneath everyday clothing, fluid-actuated carbon tendons offload 60% of spinal compression during heavy lifting or long recovery walks.
+              </p>
+              <div class="telemetry-bars">
+                <div class="t-row">
+                  <span>Load Offloading</span>
+                  <div class="t-track"><div class="t-fill" style="width: 86%;"></div></div>
+                  <span>86%</span>
+                </div>
+                <div class="t-row">
+                  <span>Gait Fluidity</span>
+                  <div class="t-track"><div class="t-fill" style="width: 95%;"></div></div>
+                  <span>95%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Atelier Consultation Form -->
+    <section id="atelier" class="atelier container">
+      <div class="atelier-layout">
+        <div class="atelier-intro">
+          <span class="mono-tag">03 // PRIVATE FITTING</span>
+          <h2>Begin your calibration.</h2>
+          <p>
+            Every build starts with a 3D anatomical scan and a conversation with our clinical engineers—no obligations, no cold medical jargon.
+          </p>
+        </div>
+
+        <form id="fitting-form" class="clean-form">
+          <div class="field">
+            <label for="user-name">Full Name</label>
+            <input type="text" id="user-name" name="userName" autocomplete="name" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="field">
+            <label for="user-email">Email Address</label>
+            <input type="email" id="user-email" name="userEmail" autocomplete="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="field">
+            <label for="system-choice">System of Interest</label>
+            <select id="system-choice" name="systemChoice">
+              <option value="Tactile Myo-Hand Mk.IV">01 — Tactile Myo-Hand Mk.IV</option>
+              <option value="Ocular Iris microLens">02 — Ocular Iris microLens</option>
+              <option value="Lumbar Exoskeletal Brace">03 — Lumbar Exoskeletal Brace</option>
+            </select>
+          </div>
+
+          <button type="submit" id="submit-btn" class="btn-solid">Request Atelier Session &rarr;</button>
+          <div id="form-result" class="form-result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>&copy; 2026 KINETIC//FORM BIOMECHANICS ATELIER</span>
+    <span>DESIGNED FOR HUMAN MOTION</span>
+  </footer>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
